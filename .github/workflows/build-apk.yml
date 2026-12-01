@@ -52,10 +52,10 @@ jobs:
           gradle --no-daemon :app:testDebugUnitTest :app:assembleDebug
 
       - name: Đổi tên APK
-        run: cp "$BUILD_DIR/app/build/outputs/apk/debug/app-debug.apk" ChamTN_NamQT-4.25.apk
+        run: cp "$BUILD_DIR/app/build/outputs/apk/debug/app-debug.apk" ChamTN_NamQT-4.24.apk
 
       - name: Tải APK lên
         uses: actions/upload-artifact@v4
         with:
-          name: ChamTN_NamQT-4.25-APK
-          path: ChamTN_NamQT-4.25.apk
+          name: ChamTN_NamQT-4.24-APK
+          path: ChamTN_NamQT-4.24.apk
